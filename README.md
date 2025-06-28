@@ -9,6 +9,10 @@
 
 - 📫 Reach out to me at **reachouttomanav@gmail.com**
 
+- 📄 Know about my experiences: [Resume](https://drive.google.com/file/d/1WQQeQrJqpPAHZemfj-n8NpBbwCKwV96s/view?usp=drivesdk)
+  
+- 🚀 Know more about me: [Portfolio website](https://manavporfolio-manav-gambhirs-projects.vercel.app/)
+
 - ⚡ Fun fact **I love to interact with new people**
 
 <h3 align="left">Connect with me:</h3>
