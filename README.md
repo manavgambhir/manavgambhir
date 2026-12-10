@@ -1,19 +1,26 @@
 <h1 align="center">Hi 👋, I'm Manav Gambhir</h1>
-  <h3 align="center">A passionate Android Developer from India</h3>
-  - 🌱 I’m currently learning about **Kotlin Multiplatform**
-  - 👯 I’m looking to collaborate on **Mobile App Development Projects**
-  - 💬 Ask me about **Android Development, Kotlin, Java, or any other general software development questions**
-  - 📫 Reach out to me at **reachouttomanav@gmail.com**
-  - 📄 Know about my experiences: [Resume](https://drive.google.com/file/d/1WQQeQrJqpPAHZemfj-n8NpBbwCKwV96s/view?usp=drivesdk)
-    
-  - 🚀 Know more about me: [Portfolio website](https://manavporfolio-manav-gambhirs-projects.vercel.app/)
-  - ⚡ Fun fact **I love to interact with new people**
-  <h3 align="left">Connect with me:</h3>
-  <p align="left">
-  <a href="https://x.com/manavgambhir11" target="blank"><img align="center" src="https://cdn.simpleicons.org/x/ffffff" alt="manavgambhir11" height="30" width="30" /></a>
-  <a href="https://linkedin.com/in/manavgambhir" target="blank"><img align="center" 
-  src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="manavgambhir" height="30" width="40" /></a>
-  </p>
+<h3 align="center">A passionate Android Developer from India</h3>
+ 
+- 🌱 I’m currently into **Kotlin Multiplatform** making scalable cross platform apps
+
+- 👯 I’m looking to collaborate on **Mobile App Development Projects**
+
+- 💬 Ask me about **Android Development, Kotlin, Java, or any other general software development questions**
+
+- 📫 Reach out to me at **reachouttomanav@gmail.com**
+
+- 📄 Know about my experiences: [Resume](https://drive.google.com/file/d/1WQQeQrJqpPAHZemfj-n8NpBbwCKwV96s/view?usp=drivesdk)
+  
+- 🚀 Know more about me: [Portfolio website](https://manavporfolio-manav-gambhirs-projects.vercel.app/)
+
+- ⚡ Fun fact **I love to interact with new people**
+
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://twitter.com/manavgambhir11" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="manavgambhir11" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/manavgambhir" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="manavgambhir" height="30" width="40" /></a>
+</p>
+
   <h3 align="left">Languages and Tools:</h3>
   <p align="left"> 
     <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" 
